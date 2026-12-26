@@ -28,7 +28,7 @@ def banner():
     print(" ██║       ╚██╔╝  ██╔══██╗██╔══╝  ██╔══██╗")
     print(" ╚██████╗   ██║   ██████╔╝███████╗██║  ██║")
     print("  ╚═════╝   ╚═╝   ╚═════╝ ╚══════╝╚═╝  ╚═╝")
-    print("          CONQUEST: CYBER SECURITY GAME by github.com/zeroami  ")
+    print("          CONQUEST: CYBER SECURITY GAME by github.com/AngelmzDev  ")
     print(f"            [ 2026 Edition - v2.0 ]       {bcolors.ENDC}\n")
 
 def load_progress():

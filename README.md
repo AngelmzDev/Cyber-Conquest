@@ -8,7 +8,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8+-green.svg)](https://www.python.org/)
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)](https://github.com/zeroami/Cyber-Conquest)
+[![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)](https://github.com/AngelmzDev/Cyber-Conquest)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-orange.svg)](CONTRIBUTING.md)
 [![Disclaimer](https://img.shields.io/badge/Disclaimer-Educational%20Only-red.svg)](DISCLAIMER)
 
@@ -62,7 +62,7 @@ Repositorio central de entrenamiento en Ciberseguridad. Documenta el viaje desde
 
 ```bash
 # Clonar repositorio
-git clone https://github.com/zeroami/Cyber-Conquest.git
+git clone https://github.com/AngelmzDev/Cyber-Conquest.git
 cd Cyber-Conquest
 
 # Ejecutar la aplicacion interactiva
@@ -215,8 +215,8 @@ Consulta la [Guia Legal](./08-Gobernanza/Guia_Legal.md) y el [DISCLAIMER](DISCLA
 
 <div align="center">
 
-**Hecho con por [zeroami](https://github.com/zeroami)**
+**Hecho con por [AngelmzDev](https://github.com/AngelmzDev)**
 
-[![GitHub](https://img.shields.io/badge/GitHub-zeroami-black?style=for-the-badge&logo=github)](https://github.com/zeroami)
+[![GitHub](https://img.shields.io/badge/GitHub-AngelmzDev-black?style=for-the-badge&logo=github)](https://github.com/AngelmzDev)
 
 </div>
